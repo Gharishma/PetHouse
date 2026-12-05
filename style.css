@@ -1,0 +1,539 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    background: #fff8ee;
+    color: #405447;
+}
+
+/* NAVIGATION */
+
+header {
+    width: 100%;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fff8ee;
+    border-bottom: 1px solid #eee5d8;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: 900;
+    color: #536d57;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #536153;
+    font-size: 14px;
+    font-weight: 800;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #d77f68;
+}
+
+.nav-btn {
+    background: #536d57;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 25px;
+}
+
+.nav-btn:hover {
+    background: #d77f68;
+    color: white;
+}
+
+/* COMMON BUTTONS */
+
+.btn {
+    display: inline-block;
+    background: #536d57;
+    color: white;
+    padding: 13px 24px;
+    border: none;
+    border-radius: 30px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 900;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #d77f68;
+    transform: translateY(-3px);
+}
+
+.second-btn {
+    display: inline-block;
+    text-decoration: none;
+    color: #536d57;
+    font-weight: 900;
+    margin-left: 15px;
+}
+
+/* COMMON TEXT */
+
+.tag {
+    color: #d77f68;
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+h1, h2 {
+    font-family: 'Playfair Display', serif;
+}
+
+h1 span {
+    color: #d77f68;
+}
+
+/* HOME PAGE */
+
+.hero {
+    background: #f7dfd3;
+    min-height: 520px;
+    padding: 70px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.hero-content {
+    max-width: 510px;
+}
+
+.hero h1 {
+    font-size: 62px;
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.description {
+    line-height: 1.9;
+    color: #687369;
+    margin-bottom: 25px;
+}
+
+.hero-image {
+    position: relative;
+}
+
+.hero-image img {
+    width: 350px;
+    height: 390px;
+    object-fit: cover;
+    border-radius: 45% 45% 25px 25px;
+    border: 8px solid white;
+}
+
+.floating-note {
+    position: absolute;
+    bottom: 10px;
+    left: -35px;
+    padding: 17px;
+    border-radius: 50%;
+    background: #f6d879;
+    color: #536d57;
+    font-weight: 900;
+    transform: rotate(-10deg);
+}
+
+.home-features {
+    text-align: center;
+    padding: 75px 8%;
+}
+
+.home-features h2 {
+    font-size: 35px;
+    margin-bottom: 35px;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.feature {
+    background: white;
+    padding: 30px;
+    border-radius: 23px;
+    box-shadow: 0 6px 20px #00000008;
+    transition: 0.3s;
+}
+
+.feature:hover {
+    transform: translateY(-7px);
+}
+
+.emoji {
+    font-size: 40px;
+    margin-bottom: 12px;
+}
+
+.feature h3 {
+    margin-bottom: 10px;
+}
+
+.feature p {
+    color: #818181;
+    margin-bottom: 15px;
+}
+
+.feature a {
+    text-decoration: none;
+    color: #d77f68;
+    font-weight: 900;
+}
+
+/* COMMON INNER PAGE BANNER */
+
+.page-banner {
+    background: #f7dfd3;
+    text-align: center;
+    padding: 65px 15px;
+}
+
+.page-banner h1 {
+    font-size: 46px;
+    margin-bottom: 15px;
+}
+
+.page-banner p:last-child {
+    color: #707b70;
+}
+
+/* PET PAGE */
+
+.pets-section {
+    padding: 45px 8% 75px;
+}
+
+.filters {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 35px;
+}
+
+.filters select {
+    padding: 12px 22px;
+    border-radius: 25px;
+    border: 1px solid #e3d8ca;
+    background: white;
+    font-family: inherit;
+}
+
+.pet-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.pet-card {
+    background: white;
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px #00000008;
+    transition: 0.3s;
+}
+
+.pet-card:hover {
+    transform: translateY(-7px);
+}
+
+.pet-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.pet-info {
+    padding: 20px;
+}
+
+.pet-type {
+    font-size: 11px;
+    color: #d77f68;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+.pet-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    margin: 9px 0;
+}
+
+.pet-info p {
+    color: #777;
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+.pet-info .btn {
+    padding: 10px 15px;
+    font-size: 12px;
+}
+
+#noPets {
+    text-align: center;
+    color: #d77f68;
+    padding: 30px;
+    font-weight: 900;
+}
+
+.back-link {
+    text-align: center;
+    margin-top: 40px;
+}
+
+/* DIARY PAGE */
+
+.diary-section {
+    padding: 50px 10% 75px;
+}
+
+.video-box {
+    max-width: 750px;
+    margin: auto;
+    background: white;
+    padding-bottom: 22px;
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px #00000008;
+}
+
+.video-box video {
+    width: 100%;
+    max-height: 420px;
+    display: block;
+    background: #333;
+}
+
+.video-box h2,
+.video-box p {
+    margin: 15px 22px 0;
+}
+
+.video-box p {
+    color: #777;
+}
+
+.gallery-heading {
+    text-align: center;
+    margin: 55px 0 25px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 22px;
+}
+
+/* ADOPTION FORM PAGE */
+
+.form-section {
+    padding: 45px 15px 75px;
+}
+
+form {
+    max-width: 540px;
+    margin: auto;
+    background: white;
+    padding: 35px;
+    border-radius: 25px;
+    box-shadow: 0 5px 25px #0000000c;
+}
+
+form h2 {
+    text-align: center;
+    font-size: 29px;
+}
+
+form > p:first-of-type {
+    text-align: center;
+    color: #888;
+    margin: 12px 0 25px;
+}
+
+form label {
+    display: block;
+    margin: 15px 0 7px;
+    font-weight: 800;
+    font-size: 14px;
+}
+
+form input,
+form select,
+form textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #e5ded4;
+    border-radius: 12px;
+    background: #fffdf9;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+}
+
+form input:focus,
+form select:focus,
+form textarea:focus {
+    border-color: #91a88e;
+}
+
+form textarea {
+    resize: vertical;
+}
+
+.submit-btn {
+    width: 100%;
+    margin-top: 22px;
+}
+
+#formMessage {
+    text-align: center;
+    margin-top: 15px;
+    font-weight: 800;
+}
+
+/* ABOUT PAGE */
+
+.about-section {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+    padding: 65px 10%;
+}
+
+.about-section img {
+    width: 45%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 25px;
+}
+
+.about-content {
+    flex: 1;
+}
+
+.about-content h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.about-content p {
+    line-height: 1.9;
+    color: #747b74;
+    margin-bottom: 15px;
+}
+
+.about-content h3 {
+    margin: 20px 0 12px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #536d57;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-weight: 800;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .pet-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-section {
+        flex-direction: column;
+    }
+
+    .about-section img {
+        width: 100%;
+    }
+}
+
+@media (max-width: 550px) {
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .hero-image img {
+        width: 270px;
+        height: 300px;
+    }
+
+    .feature-grid,
+    .pet-grid,
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .page-banner h1 {
+        font-size: 35px;
+    }
+
+    .filters {
+        flex-direction: column;
+    }
+
+    form {
+        padding: 25px 20px;
+    }
+
+    .second-btn {
+        margin-top: 15px;
+    }
+}

@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetHouse - Our Pets</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="logo">🐾 PetHouse</a>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="pets.html">Our Pets</a>
+        <a href="diaries.html">Pet Diaries</a>
+        <a href="about.html">About</a>
+        <a href="adopt.html" class="nav-btn">Adopt Now</a>
+    </nav>
+</header>
+
+<section class="page-banner">
+    <p class="tag">MEET YOUR NEW BEST FRIEND</p>
+    <h1>Our adorable <span>friends!</span></h1>
+    <p>Little paws, big personalities. Who will you choose?</p>
+</section>
+
+<section class="pets-section">
+
+    <div class="filters">
+        <select id="typeFilter">
+            <option value="all">All pets</option>
+            <option value="dog">Dogs</option>
+            <option value="cat">Cats</option>
+        </select>
+
+        <select id="ageFilter">
+            <option value="all">All ages</option>
+            <option value="young">Young</option>
+            <option value="adult">Adult</option>
+        </select>
+    </div>
+
+    <div class="pet-grid">
+
+        <div class="pet-card" data-type="dog" data-age="young">
+            <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=500" alt="Cookie">
+            <div class="pet-info">
+                <span class="pet-type">DOG · YOUNG</span>
+                <h3>Cookie 🍪</h3>
+                <p>2 years old · Playful and friendly</p>
+                <a href="adopt.html?pet=Cookie" class="btn">Adopt Cookie</a>
+            </div>
+        </div>
+
+        <div class="pet-card" data-type="cat" data-age="adult">
+            <img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?w=500" alt="Milo">
+            <div class="pet-info">
+                <span class="pet-type">CAT · ADULT</span>
+                <h3>Milo 🐱</h3>
+                <p>4 years old · Calm and cuddly</p>
+                <a href="adopt.html?pet=Milo" class="btn">Adopt Milo</a>
+            </div>
+        </div>
+
+        <div class="pet-card" data-type="dog" data-age="adult">
+            <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=500" alt="Bruno">
+            <div class="pet-info">
+                <span class="pet-type">DOG · ADULT</span>
+                <h3>Bruno 🐶</h3>
+                <p>5 years old · Loyal and gentle</p>
+                <a href="adopt.html?pet=Bruno" class="btn">Adopt Bruno</a>
+            </div>
+        </div>
+
+        <div class="pet-card" data-type="cat" data-age="young">
+            <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=500" alt="Luna">
+            <div class="pet-info">
+                <span class="pet-type">CAT · YOUNG</span>
+                <h3>Luna 🌙</h3>
+                <p>1 year old · Curious and sweet</p>
+                <a href="adopt.html?pet=Luna" class="btn">Adopt Luna</a>
+            </div>
+        </div>
+
+    </div>
+
+    <p id="noPets" hidden>No pets found! Try another filter 🐾</p>
+
+    <div class="back-link">
+        <a href="index.html" class="btn">← Back to Home</a>
+    </div>
+</section>
+
+<footer>Every paw deserves a loving home. ♡</footer>
+
+</body>
+</html>

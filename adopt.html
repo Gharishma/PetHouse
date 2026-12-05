@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetHouse - Adoption</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="logo">🐾 PetHouse</a>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="pets.html">Our Pets</a>
+        <a href="diaries.html">Pet Diaries</a>
+        <a href="about.html">About</a>
+        <a href="adopt.html" class="nav-btn">Adopt Now</a>
+    </nav>
+</header>
+
+<section class="page-banner">
+    <p class="tag">A NEW FRIENDSHIP BEGINS</p>
+    <h1>Adopt with <span>love!</span></h1>
+    <p>Your new best friend could be just one application away.</p>
+</section>
+
+<section class="form-section">
+    <form id="adoptionForm">
+        <h2>Adoption Application 🐾</h2>
+        <p>Tell us a little about yourself!</p>
+
+        <label for="name">Full Name</label>
+        <input type="text" id="name" placeholder="Your name">
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="Your email">
+
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" placeholder="10-digit phone number">
+
+        <label for="pet">Choose Your Pet</label>
+        <select id="pet">
+            <option value="">Select a pet</option>
+            <option value="Cookie">Cookie</option>
+            <option value="Milo">Milo</option>
+            <option value="Bruno">Bruno</option>
+            <option value="Luna">Luna</option>
+        </select>
+
+        <label for="reason">Why do you want to adopt?</label>
+        <textarea id="reason" rows="4" placeholder="Tell us something..."></textarea>
+
+        <button type="submit" class="btn submit-btn">Submit Application ♡</button>
+
+        <p id="formMessage" aria-live="polite"></p>
+    </form>
+</section>
+
+<footer>Thank you for choosing adoption! ♡</footer>
+
+</body>
+</html>
